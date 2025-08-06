@@ -117,7 +117,7 @@ var config = {
             alignment: 'right',
             hidden: false,
             title: '',
-            image: 'https://i.ibb.co/nsBNQQ0j/MEF-AAP-027-BAP-PART-II-2025-07-31-13-15-47.png',
+            image: 'https://i.ibb.co/JFnjssMr/MEF-AAP-027-BAP-PART-II-2025-08-06-21-22-27.png',
             description: '',
             location: {
               center: [28.744,41.074],
