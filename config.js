@@ -87,7 +87,7 @@ var config = {
             alignment: 'centered',
             hidden: false,
             title: '',
-            image: 'https://i.ibb.co/Mk4PKsJL/MEF-AAP-027-BAP-PART-II-2025-07-31-11-20-56.png',
+            image: 'https://i.ibb.co/kVjcb4MP/MEF-AAP-027-BAP-PART-II-2025-08-06-21-20-23.png',
             description: '',
             location: {
               center: [28.744,41.074],
